@@ -1,15 +1,11 @@
 {
   "name": "sweet-shop-backend",
   "version": "1.0.0",
-  "description": "Backend for Sweet Shop Management System",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js",
-    "test": "jest"
+    "dev": "nodemon index.js"
   },
-  "author": "Saina Saluja",
-  "license": "MIT",
   "dependencies": {
     "bcrypt": "^6.0.0",
     "bcryptjs": "^2.4.3",
@@ -19,11 +15,8 @@
     "sqlite3": "^5.1.7"
   },
   "devDependencies": {
-    "jest": "^29.7.0",
-    "supertest": "^6.3.3",
-    "nodemon": "^3.1.11"
-  },
-  "jest": {
-    "testEnvironment": "node"
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
   }
 }
